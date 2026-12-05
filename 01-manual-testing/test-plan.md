@@ -59,8 +59,7 @@
 
 - Google Chrome.
 - Chrome DevTools.
-- Desktop viewport: 1920 × 1080.
-- Mobile viewport: 390 × 844.
+- Desktop viewport: 2560 × 1440.
 
 ## 8. Приоритизация проверок
 
